@@ -1,0 +1,40 @@
+#Delta Time-The time between each loop, with each iteration loop takes longer..keeps speed consistent _busy_loop
+    # dt=clock.tick(fps) / 1000.0
+
+    #Background
+    # screen.fill((0,0,0))
+    # [screen.blit(bg_b, (0,0)) for bg_b in bgs]
+
+    
+            
+        #Keystrokes
+        #Key Down
+        # if event.type == pygame.KEYDOWN:
+        #     if event.key == pygame.K_LEFT:
+        #         player.movements.insert(0, -(player.speed))
+        #         player.movements.insert(1, "running")
+        #         player.direction_l.insert(0, True)
+        #         player.counter=0
+        #     if event.key == pygame.K_RIGHT:
+        #         player.movements.insert(0, player.speed)
+        #         player.movements.insert(1, "running")
+        #         player.direction_l.insert(0, False)
+        #         player.counter=0
+                    
+        # #Key Up
+        # if event.type == pygame.KEYUP:
+        #     if event.key == pygame.K_LEFT:
+        #         player.movements.remove(-(player.speed))
+        #         player.movements.remove("running")
+        #         player.direction_l.remove(True)
+        #         player.counter=0
+        #     if event.key == pygame.K_RIGHT:
+        #         player.movements.remove(player.speed)
+        #         player.movements.remove("running")
+        #         player.direction_l.remove(False)
+        #         player.counter=0
+
+    # if player.movements:
+    #     player.hitbox.x += ((player.movements[0]) * (dt))
+    #     print(dt)
+    # player.player_animation()
